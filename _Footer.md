@@ -1,0 +1,3 @@
+[Home](Home) · [Website & full documentation](https://wavepilot.moesabbah.dev/) · [Source](https://github.com/2GSolution/2g-wavepilot-ai) · [Verification](https://github.com/2GSolution/2g-wavepilot-ai/blob/main/VERIFICATION.md)
+
+A project by **MoeSabbah & 2G**. This Wiki guides you to the maintained documentation; device-specific procedures remain in the linked guides. **PolyForm Noncommercial 1.0.0** · Receive-only · AI optional.
